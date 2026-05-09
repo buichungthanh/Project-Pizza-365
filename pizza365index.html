@@ -1,0 +1,627 @@
+<!DOCTYPE html>
+<html>
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <!-- font -->
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css?family=Lato">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/4.7.0/css/font-awesome.min.css">
+  <script src="https://ajax.googleapis.com/ajax/libs/jquery/3.5.1/jquery.min.js"></script>
+  <script src="https://maxcdn.bootstrapcdn.com/bootstrap/4.5.2/js/bootstrap.min.js"></script>
+  <link rel="stylesheet" href="css/stylemin.css">
+  <link rel="stylesheet" href="css/color.css">
+  <title> Pizza 365 v0.5</title>
+</head>
+
+<body>
+  <!-- Menu -->
+  <div class="container-fluid">
+    <div class="row">
+      <div class="col-sm-12">
+        <nav class="navbar fixed-top navbar-expand-lg navbar-light bg-light">
+          <button class="navbar-toggler" type="button" data-toggle="collapse" data-target="#navbarNav"
+            aria-controls="navbarNav" aria-expanded="false" aria-label="Toggle navigation">
+            <span class="navbar-toggler-icon"></span>
+          </button>
+          <div class="collapse navbar-collapse" id="navbarNav">
+            <ul class="navbar-nav nav-fill w-100">
+              <li class="nav-item active">
+                <a class="nav-link" href="#">HOME</a>
+              </li>
+              <li class="nav-item">
+                <a class="nav-link" href="#combo">SIZE COMBOS</a>
+              </li>
+              <li class="nav-item">
+                <a class="nav-link" href="#type">PIZZA TYPES</a>
+              </li>
+              <li class="nav-item">
+                <a class="nav-link" href="#contact">FORM CONTACT</a>
+              </li>
+            </ul>
+          </div>
+        </nav>
+      </div>
+    </div>
+  </div>
+
+  <!-- Content -->
+  <div class="container" style="padding: 70px 0px 50px 0px">
+    <div class="row">
+      <div class="col-sm-12">
+        <div class="row">
+          <!-- Title row home -->
+          <div class="col-sm-12">
+            <h1><b class="text-main">Pizza 365</b></h1>
+            <p style="font-style: italic" class="text-second">Truly italian!</p>
+          </div>
+
+          <!-- Slide row home -->
+          <div class="col-sm-12">
+            <div id="carouselExampleIndicators" class="carousel slide" data-ride="carousel" data-interval="2000">
+              <ol class="carousel-indicators">
+                <li data-target="#carouselExampleIndicators" data-slide-to="0" class="active"></li>
+                <li data-target="#carouselExampleIndicators" data-slide-to="1"></li>
+                <li data-target="#carouselExampleIndicators" data-slide-to="2"></li>
+                <li data-target="#carouselExampleIndicators" data-slide-to="3"></li>
+                <li data-target="#carouselExampleIndicators" data-slide-to="4"></li>
+              </ol>
+              <div class="carousel-inner">
+                <div class="carousel-item active">
+                  <img class="d-block w-100" src="images/anh_mon_1.jpg" alt="First slide" />
+                </div>
+                <div class="carousel-item">
+                  <img class="d-block w-100" src="images/anh_mon_2.jpg" alt="Second slide" />
+                </div>
+                <div class="carousel-item">
+                  <img class="d-block w-100" src="images/anh_mon_3.jpg" alt="Third slide" />
+                </div>
+                <div class="carousel-item">
+                  <img class="d-block w-100" src="images/anh_mon_4.jpg" alt="Fourth slide" />
+                </div>
+                <div class="carousel-item">
+                  <img class="d-block w-100" src="images/anh_mon_5.jpg" alt="Fifth slide" />
+                </div>
+              </div>
+              <a class="carousel-control-prev" href="#carouselExampleIndicators" role="button" data-slide="prev">
+                <span class="carousel-control-prev-icon" aria-hidden="true"></span>
+                <span class="sr-only">Previous</span>
+              </a>
+              <a class="carousel-control-next" href="#carouselExampleIndicators" role="button" data-slide="next">
+                <span class="carousel-control-next-icon" aria-hidden="true"></span>
+                <span class="sr-only">Next</span>
+              </a>
+            </div>
+          </div>
+
+          <!-- Title ưu điểm của Quán -->
+          <div class="col-sm-12 text-center p-4 mt-4">
+            <h2><b class="p-2 border-bottom">Tại sao lại Pizza 365</b></h2>
+          </div>
+
+          <!-- Content ưu điểm của Quán -->
+          <div class="col-sm-12">
+            <div class="row">
+              <div class="col-sm-3 p-3 bg-brand-01 text-white border">
+                <h3 class="p-2">Không ngừng cải tiến</h3>
+                <p class="p-2">Cải tiến sản phẩm, chất lượng và trải nghiệm khách hàng luôn là yếu tố tiên quyết trong
+                  chiến lược kinh doanh của chúng tôi nhằm thúc đẩy tăng trưởng và trở thành thương hiệu pizza hàng đầu.
+                </p>
+              </div>
+              <div class="col-sm-3 p-3 bg-brand-02 text-white border">
+                <h3 class="p-2">Trải nghiệm dễ dàng</h3>
+                <p class="p-2">Chúng tôi đơn giản hướng đến việc trở thành thương hiệu của mọi nhà, mọi lúc, mọi nơi.
+                </p>
+              </div>
+              <div class="col-sm-3 p-3 bg-brand-03 text-white border">
+                <h3 class="p-2">Hướng đến sự vượt trội</h3>
+                <p class="p-2">"Vượt trội" không chỉ là một khái niệm lớn. Thay vào đó, giá trị này là cốt lõi trong mỗi
+                  con người của chúng tôi, trong mỗi công việc mà họ làm.</p>
+              </div>
+              <div class="col-sm-3 p-3 bg-brand-04 text-white border">
+                <h3 class="p-2">Thể hiện đam mê</h3>
+                <p class="p-2">Chúng tôi sẵn lòng hỗ trợ vô điều kiện và linh động điều chỉnh tùy theo thử thách để tìm
+                  ra giải pháp.</p>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <div id="combo" class="row">
+          <!-- Title Size Combos -->
+          <div class="col-sm-12 text-center p-4 mt-4">
+            <h2><b class="p-1 border-bottom">Menu combo Pizza 365</b></h2>
+            <p><span class="p-2">Hãy chọn combo phù hợp với bạn</span></p>
+          </div>
+          <!-- Content các Size Combos -->
+          <div class="col-sm-12">
+            <div class="row">
+              <div class="col-sm-4">
+                <div class="card">
+                  <div class="card-header bg-main-brand text-white text-center">
+                    <h3>S ( Small size)</h3>
+                  </div>
+                  <div class="card-body text-center">
+                    <ul class="list-group list-group-flush">
+                      <li class="list-group-item">
+                        Đường kính <b> 20 cm</b>
+                      </li>
+                      <li class="list-group-item">Sườn nướng <b>2</b></li>
+                      <li class="list-group-item">Salad <b>200 gr</b></li>
+                      <li class="list-group-item">Nước ngọt <b>2</b></li>
+                      <li class="list-group-item">
+                        <h1>VND <b>150,000</b></h1>
+                      </li>
+                    </ul>
+                  </div>
+                  <div class="card-footer text-center">
+                    <button class="btn-green" id="btn-size-small" data-is-selected="N">
+                      Chọn
+                    </button>
+                  </div>
+                </div>
+              </div>
+              <div class="col-sm-4">
+                <div class="card">
+                  <div class="card-header bg-main-brand text-white text-center">
+                    <h3>M (Medium size)</h3>
+                  </div>
+                  <div class="card-body text-center">
+                    <ul class="list-group list-group-flush">
+                      <li class="list-group-item">
+                        Đường kính <b> 25 cm</b>
+                      </li>
+                      <li class="list-group-item">Sườn nướng <b>4</b></li>
+                      <li class="list-group-item">Salad <b> 300 gr</b></li>
+                      <li class="list-group-item">Nước ngọt <b>3</b></li>
+                      <li class="list-group-item">
+                        <h1>VND <b>200,000</b></h1>
+                      </li>
+                    </ul>
+                  </div>
+                  <div class="card-footer text-center">
+                    <button class="btn-green" id="btn-size-medium" data-is-selected="N"> Chọn </button>
+                  </div>
+                </div>
+              </div>
+              <div class="col-sm-4">
+                <div class="card">
+                  <div class="card-header bg-main-brand text-white text-center">
+                    <h3>L ( Large size )</h3>
+                  </div>
+                  <div class="card-body text-center">
+                    <ul class="list-group list-group-flush">
+                      <li class="list-group-item">
+                        Đường kính <b> 30 cm</b>
+                      </li>
+                      <li class="list-group-item">Sườn nướng <b>8</b></li>
+                      <li class="list-group-item">Salad <b> 500 gr</b></li>
+                      <li class="list-group-item">Nước ngọt <b>4</b></li>
+                      <li class="list-group-item">
+                        <h1>VND <b>250,000</b></h1>
+                      </li>
+                    </ul>
+                  </div>
+                  <div class="card-footer text-center">
+                    <button class="btn-green" id="btn-size-large" data-is-selected="N"> Chọn </button>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <div id="type" class="row">
+          <!-- Title Pizza Type -->
+          <div class="col-sm-12 text-center p-4 mt-4">
+            <h2><b class="p-2 border-bottom">Chọn loại pizza</b></h2>
+          </div>
+
+          <!-- Content Pizza Type -->
+          <div class="col-sm-12">
+            <div class="row">
+              <div class="col-sm-4">
+                <div class="card w-100" style="width: 18rem">
+                  <img src="images/pizza_type_hawai.jpg" class="card-img-top" />
+                  <div class="card-body">
+                    <h3>Pizza Hawai</h3>
+                    <p>Món ăn thanh đạm</p>
+                    <p>
+                      Hãy thưởng thức món ăn với phong cách Alo Ha đến từ
+                      Hawai.
+                    </p>
+                    <p>
+                      <button class="btn-green" id="btn-type-hawai" data-is-selected="N"> Chọn </button>
+                    </p>
+                  </div>
+                </div>
+              </div>
+              <div class="col-sm-4">
+                <div class="card w-100" style="width: 18rem">
+                  <img src="images/pizza_type_hai_san.jpg" class="card-img-top" />
+                  <div class="card-body">
+                    <h3>Pizza Hải sản</h3>
+                    <p>Món ăn đến từ biển</p>
+                    <p>
+                      Bạn đã thử pizza được chế biến từ nguyên liệu hải sản chưa ?
+                    </p>
+                    <p>
+                      <button class="btn-green" id="btn-type-hai-san" data-is-selected="N"> Chọn </button>
+                    </p>
+                  </div>
+                </div>
+              </div>
+              <div class="col-sm-4">
+                <div class="card w-100" style="width: 18rem">
+                  <img src="images/pizza_type_thit_nuong.jpg" class="card-img-top" />
+                  <div class="card-body">
+                    <h3>Pizza Bacon</h3>
+                    <p>Món ăn đăc biệt</p>
+                    <p>
+                      Được chế biến từ thịt bacon. Mang đến hương vị mới lạ.
+                    </p>
+                    <p>
+                      <button class="btn-green" id="btn-type-bacon" data-is-selected="N"> Chọn </button>
+                    </p>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <div id="contact" class="row">
+          <!-- Title Form Contact Us -->
+          <div class="col-sm-12 text-center p-4 mt-4">
+            <h2><b class="p-2 border-bottom">Thông tin đơn hàng</b></h2>
+          </div>
+
+          <!-- Content Form Contact Us -->
+          <div class="col-sm-12 p-2 jumbotron">
+            <div class="row">
+              <div class="col-sm-12">
+                <div class="form-group">
+                  <label for="input-name">Họ và tên</label>
+                  <input type="text" class="form-control" id="input-name" placeholder="Họ và tên" />
+                </div>
+                <div class="form-group">
+                  <label for="email">Email</label>
+                  <input type="text" class="form-control" id="input-email" placeholder="Email" />
+                </div>
+                <div class="form-group">
+                  <label for="input-phone">Điện thoại</label>
+                  <input type="text" class="form-control" id="input-phone" placeholder="Điện thoại" />
+                </div>
+                <div class="form-group">
+                  <label for="input-address">Địa chỉ</label>
+                  <input type="text" class="form-control" id="input-address" placeholder="Địa chỉ" />
+                </div>
+                <div class="form-group">
+                  <label for="message">Lời nhắn</label>
+                  <input type="text" class="form-control" id="input-message" placeholder="Lời nhắn" />
+                </div>
+                <div class="form-group">
+                  <label for="message">Mã giảm giá</label>
+                  <input type="text" class="form-control" id="input-voucher" placeholder="Mã voucher" />
+                </div>
+                <button type="button" id="btnKiemtra" class="btn-green"> Kiểm tra đơn </button>
+
+              </div>
+            </div>
+          </div>
+          <!-- vùng hiển thị thông tin đơn hàng(order) -->
+          <div id="div-container-order" class="container bg-info p-2 jumbotron" style="display: none;" >
+            <div id="div-order-infor" class="text-white p-3">thông tin đơn hàng vào đây</div>
+            <div class="p-2">
+              <button type="button" class="btn-yellow" id="btnGuiDon"> Gửi đơn </button>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- Footer -->
+  <div class="container-fluid bg-light p-3">
+    <div class="row text-center">
+      <div class="col-sm-12">
+        <h4 class="m-2">Footer</h4>
+        <a href="#" class="btn bg-main-brand text-white m-3"><i class="fa fa-arrow-up mr-2"></i>To the top</a>
+        <div class="m-2">
+          <i class="fa fa-facebook-official text-main"></i>
+          <i class="fa fa-instagram text-main"></i>
+          <i class="fa fa-snapchat text-main"></i>
+          <i class="fa fa-pinterest-p text-main "></i>
+          <i class="fa fa-twitter text-main"></i>
+          <i class="fa fa-linkedin text-main"></i>
+        </div>
+      </div>
+    </div>
+  </div>
+</body>
+<script>
+  "use strict";
+  /*** REGION 1 - Global variables - Vùng khai báo biến, hằng số, tham số TOÀN CỤC */
+  // Mảng danh sách các mã giảm giá
+  var gDiscountVouchers = [
+    { voucherID: "10345", percentDiscount: 20 }, // mã giảm giá là 10345, phần trăm giảm giá 20%
+    { voucherID: "11346", percentDiscount: 10 },
+    { voucherID: "20445", percentDiscount: 5  },
+    { voucherID: "21457", percentDiscount: 30 },
+    { voucherID: "32154", percentDiscount: 20 },
+    { voucherID: "30546", percentDiscount: 25 },
+    { voucherID: "41351", percentDiscount: 15 },
+    { voucherID: "53360", percentDiscount: 5  },
+    { voucherID: "65343", percentDiscount: 30 },
+    { voucherID: "78328", percentDiscount: 40 },
+  ];
+
+
+  var Ssize = { size: "S", R: 20, Suon: 2, Salad: 200, Sweetdink: 2, Price: 150000 };
+  var Msize = { size: "M", R: 25, Suon: 4, Salad: 300, Sweetdink: 3, Price: 200000 };
+  var Lsize = { size: "L", R: 30, Suon: 8, Salad: 500, Sweetdink: 4, Price: 250000 };
+
+  var Hawai = { namePizza: "Pizza Hawai" };
+  var HaiSan = { namePizza: "Pizza Hải Sản" };
+  var BaCon = { namePizza: "Pizza BaCon" };
+
+  var gSelectMenu = null;
+  var gSelectPizza = null;
+  var gOrder = null;
+
+  var gBTN_SmallSize = document.getElementById("btn-size-small");
+  var gBTN_MediumSize = document.getElementById("btn-size-medium");
+  var gBTN_LargeSize = document.getElementById("btn-size-large");
+
+  var gBTN_PizzaHawai = document.getElementById("btn-type-hawai");
+  var gBTN_PizzaHaiSan = document.getElementById("btn-type-hai-san");
+  var gBTN_PizzaBacon = document.getElementById("btn-type-bacon");
+
+  var gBTN_KiemTraDon = document.getElementById("btnKiemtra");
+  var gBTn_GuiDon = document.getElementById("btnGuiDon");
+
+  var InputName = document.getElementById("input-name");
+  var InputEmail = document.getElementById("input-email");
+  var InputSDT = document.getElementById("input-phone");
+  var InputAddress = document.getElementById("input-address");
+  var InputLoiNhan = document.getElementById("input-message");
+  var InputDiscout = document.getElementById("input-voucher");
+
+  /*** REGION 2 - Vùng gán / thực thi hàm xử lý sự kiện cho các elements */
+
+  gBTN_SmallSize.addEventListener("click", function () {
+    nutDuocChon(this, gBTN_SmallSize, gBTN_MediumSize, gBTN_LargeSize);
+    changeColorButton(this, gBTN_MediumSize, gBTN_LargeSize);
+    gSelectMenu = ShowInforMenu(Ssize);
+    gSelectMenu.displayInConsoleLog();
+
+  });
+
+  gBTN_MediumSize.addEventListener("click", function () {
+    nutDuocChon(this, gBTN_SmallSize, gBTN_MediumSize, gBTN_LargeSize);
+    changeColorButton(gBTN_SmallSize, this, gBTN_LargeSize);
+    gSelectMenu = ShowInforMenu(Msize);
+    gSelectMenu.displayInConsoleLog();
+  });
+
+  gBTN_LargeSize.addEventListener("click", function () {
+    nutDuocChon(this, gBTN_SmallSize, gBTN_MediumSize, gBTN_LargeSize);
+    changeColorButton(gBTN_SmallSize, gBTN_MediumSize, this);
+    gSelectMenu = ShowInforMenu(Lsize);
+    gSelectMenu.displayInConsoleLog();
+  });
+
+  // Chọn Pizza
+  gBTN_PizzaHawai.addEventListener("click", function () {
+    nutDuocChon(this, gBTN_PizzaHawai, gBTN_PizzaHaiSan, gBTN_PizzaBacon);
+    changeColorButton(this, gBTN_PizzaHaiSan, gBTN_PizzaBacon);
+    gSelectPizza = Hawai;
+    ShowPizza(Hawai);
+  });
+
+  gBTN_PizzaHaiSan.addEventListener("click", function () {
+    nutDuocChon(this, gBTN_PizzaHawai, gBTN_PizzaHaiSan, gBTN_PizzaBacon);
+    changeColorButton(gBTN_PizzaHawai, gBTN_PizzaHaiSan, gBTN_PizzaBacon);
+    gSelectPizza = HaiSan;
+    ShowPizza(HaiSan);
+  });
+
+  gBTN_PizzaBacon.addEventListener("click", function () {
+    nutDuocChon(this, gBTN_PizzaHawai, gBTN_PizzaHaiSan, gBTN_PizzaBacon);
+    changeColorButton(gBTN_PizzaHawai, gBTN_PizzaHaiSan, gBTN_PizzaBacon);
+    gSelectPizza = BaCon;
+    ShowPizza(BaCon);
+  });
+
+
+  gBTN_KiemTraDon.addEventListener("click", function () {
+    let Name = InputName.value.trim();
+    let Email = InputEmail.value.trim();
+    let SDT = InputSDT.value.trim();
+    let Diachi = InputAddress.value.trim();
+    let LoiNhan = InputLoiNhan.value.trim();
+    let MaGimaGia = InputDiscout.value.trim();
+    let PhantramGiamGia = 0;
+    let ShowInforWeb = document.getElementById("div-order-infor");
+    let div = document.getElementById("div-container-order");
+    gDiscountVouchers.forEach(s => {
+      if (s.voucherID === MaGimaGia) {
+        PhantramGiamGia = s.percentDiscount;
+      } 
+
+      
+      return PhantramGiamGia;
+    })
+      if(MaGimaGia === ""){
+          MaGimaGia = "Không có mã giảm giá";
+      }
+
+    if (gSelectMenu === null || gSelectPizza === null) {
+      alert('Bạn chưa chọn thực đơn hoạc loại pizza');
+      div.style.display = "none";
+    }else{
+      div.style.display = "block"
+    }
+
+
+    let getMenu = gSelectMenu;
+    let getPizza = gSelectPizza;
+   
+    let thongtin = getorder(getMenu, getPizza, Name, Email, SDT, Diachi, LoiNhan, MaGimaGia, PhantramGiamGia);
+    if(!Name || !Email || !SDT || !Diachi ){
+      alert('Ban phai nhap du thong tin');
+      return ;
+    }
+    if(!checkEmail(Email)){
+      alert('email chưa đúng dịnh dạng');
+    }
+    if(!checksdt(SDT)){
+      alert('Sdt chưa đúng định dạng ');
+    }
+    gOrder = thongtin ;
+    
+    ShowInforWeb.innerHTML = "";
+    ShowInforWeb.innerHTML = `
+          <h4>Menu đã chọn</h4>
+          <p><b>Size:</b> ${thongtin.menuDuocChon.menuName}</p>
+          <p><b>Đường kính:</b> ${thongtin.menuDuocChon.duongKinhCM} cm</p>
+          <p><b>Sườn nướng:</b> ${thongtin.menuDuocChon.suonNuong}</p>
+          <p><b>Salad:</b> ${thongtin.menuDuocChon.saladGr} g</p>
+          <p><b>Nước ngọt:</b> ${thongtin.menuDuocChon.drink}</p>
+          <p><b>Giá gốc:</b> ${thongtin.menuDuocChon.priceVND} VND</p>
+
+          <h4>Pizza</h4>
+          <p>${thongtin.loaiPizza.namePizza}</p>
+
+          <h4>Thông tin khách hàng</h4>
+          <p><b>Tên:</b> ${thongtin.hovaTen}</p>
+          <p><b>SĐT:</b> ${thongtin.dienThoai}</p>
+          <p><b>Địa chỉ:</b> ${thongtin.diaChi}</p>
+          <p><b>Lời nhắn:</b> ${thongtin.loiNhan}</p>
+
+          <h4>Thanh toán</h4>
+          <p><b>Voucher:</b> ${thongtin.voucher}</p>
+          <p><b>Giảm giá:</b> ${thongtin.phanTramGiamGia}%</p>
+          <p><b>Giá sau giảm:</b> ${thongtin.priceAnnualVND()} VND</p>
+       `;
+
+    
+  })
+
+    gBTn_GuiDon.addEventListener("click",function(){
+        gOrder.ShowConsoLog();
+    }
+
+    )
+
+  /*** REGION 3 - Event handlers - Vùng khai báo các hàm xử lý sự kiện */
+
+  /*** REGION 4 - Common funtions - Vùng khai báo hàm dùng chung trong toàn bộ chương trình*/
+
+  function ShowInforMenu(paramMenu) {
+    const vPackagesSize = {
+      menuName: paramMenu.size,
+      duongKinhCM: paramMenu.R,
+      suonNuong: paramMenu.Suon,
+      saladGr: paramMenu.Salad,
+      drink: paramMenu.Sweetdink,
+      priceVND: paramMenu.Price,
+      displayInConsoleLog: function () {
+        console.log("%c Menu bạn chọn là: " + this.menuName, "color:red");
+        console.log("Đường kính: " + this.duongKinhCM + " cm");
+        console.log("Sườn nướng: " + this.suonNuong);
+        console.log("Salad: " + this.saladGr + " g");
+        console.log("Nước ngọt: " + this.drink);
+        // console.log("Giá: " + this.priceVND + " VND");
+      }
+    }
+    return vPackagesSize;
+  }
+
+  function ShowPizza(paramPizza) {
+    console.log("%c Pizza bạn chọn là: " + paramPizza.namePizza, "color:red");
+    return paramPizza.namePizza;
+  }
+
+  function getorder(paramMenu, paramPizza, paramhoTen, paramEmail, paramDienThoai, paramdiaChi, paramloiNhan, paramMagiamgia, paramPhanTramGiamGia) {
+    const vOrder = {
+      menuDuocChon: paramMenu,
+      loaiPizza: paramPizza,
+      hovaTen: paramhoTen,
+      dienThoai: paramDienThoai,
+      diaChi: paramdiaChi,
+      loiNhan: paramdiaChi,
+      voucher: paramMagiamgia,
+      phanTramGiamGia: Number(paramPhanTramGiamGia),
+
+      priceAnnualVND: function () {
+        let price = this.menuDuocChon.priceVND;
+        if (this.phanTramGiamGia > 0) {
+          price = price * (1 - this.phanTramGiamGia / 100);
+        }
+        return price;
+      },
+      ShowConsoLog: function () {
+        this.menuDuocChon.displayInConsoleLog();
+        console.log("Khách chọn: " + this.loaiPizza.namePizza);
+        console.log("%cTên bạn chọn là: " + this.hovaTen, "color:red");
+        console.log("SDT: " + this.dienThoai + " cm");
+        console.log("Dia chi: " + this.diaChi);
+        console.log("Loi nhan: " + this.loiNhan + " g");
+        console.log("Ma giam gia: " + this.voucher);
+        console.log("Giá: " + this.priceAnnualVND() + " VND");
+      }
+
+
+
+    }
+
+
+    return vOrder;
+  }
+
+  function nutDuocChon(selectBtn, btn1, btn2, btn3) {
+    btn1.dataset.isSelected = "N";
+    btn2.dataset.isSelected = "N";
+    btn3.dataset.isSelected = "N";
+
+    selectBtn.dataset.isSelected = "Y";
+  }
+  function changeColorButton(btn1, btn2, btn3) {
+
+    if (btn1.dataset.isSelected === "Y") {
+      btn2.setAttribute("data-is-selected", "N");
+      btn3.setAttribute("data-is-selected", "N");
+
+      btn1.className = "btn-yellow";
+      btn2.className = "btn-green";
+      btn3.className = "btn-green";
+
+    } else if (btn2.dataset.isSelected === "Y") {
+      btn1.setAttribute("data-is-selected", "N");
+      btn3.setAttribute("data-is-selected", "N");
+      btn1.className = "btn-green";
+      btn2.className = "btn-yellow";
+      btn3.className = "btn-green";
+
+    } else if (btn3.dataset.isSelected === "Y") {
+
+      btn1.dataset.isSelected = "N";
+      btn2.dataset.isSelected = "N";
+      btn1.className = "btn-green";
+      btn2.className = "btn-green";
+      btn3.className = "btn-yellow";
+    }
+  }
+
+  function checkEmail(paramEmail){
+    const regex = /^[^\s@]+@[^\s@]+\.[^\s@]+$/;
+    return regex.test(paramEmail);
+  }
+  function checksdt(paramSdt){
+    const regex = /^(0|\+)(\d{9}|\d{11})$/;
+   return regex.test(paramSdt);
+   }
+</script>
+
+</html>
